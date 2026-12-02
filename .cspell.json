@@ -144,6 +144,7 @@
     "LASTEXITCODE",
     "latte",
     "LBEG",
+    "LDFLAGS",
     "ldproxy",
     "ledc",
     "LEDC",
